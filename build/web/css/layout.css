@@ -1,0 +1,179 @@
+@import url(http://fonts.googleapis.com/css?family=Open+Sans:400,600,300);
+/* home.html */
+#page1 header {margin-bottom:0}
+#page1 #content .padding {padding:0 12px}
+#page1 #content .col-1 {width:292px;margin-right:9px}
+#page1 #content .col-2 {width:292px}
+#page1 #content .col-3 {width:597px;margin-right:40px}
+#page1 #content {border-radius:0;-moz-border-radius:0;-webkit-border-radius:0}
+#page1 footer .col-1 {width:190px;margin-right:55px}
+#page1 footer .col-2 {width:110px;margin-right:55px}
+#page1 footer .col-3 {width:140px;margin-right:65px}
+#page1 footer .col-4 {width:235px}
+/* news.html */
+#page2 #content .col-1 {width:292px;margin-right:9px}
+#page2 #content .col-2 {width:292px}
+#page2 #content .col-3 {width:650px;margin-right:45px}
+#page2 #content .col-4 {width:232px}
+#page2 #content {padding:12px 0}
+#page2 footer .col-1 {width:190px;margin-right:55px}
+#page2 footer .col-2 {width:110px;margin-right:55px}
+#page2 footer .col-3 {width:140px;margin-right:65px}
+#page2 footer .col-4 {width:235px}
+/* services.html */
+#page3 #content .col-1 {width:292px;margin-right:9px}
+#page3 #content .col-2 {width:292px}
+#page3 #content .col-3 {width:425px;margin-right:45px}
+#page3 #content .col-4 {width:420px}
+#page3 #content {padding:12px 0}
+#page3 footer .col-1 {width:190px;margin-right:55px}
+#page3 footer .col-2 {width:110px;margin-right:55px}
+#page3 footer .col-3 {width:140px;margin-right:65px}
+#page3 footer .col-4 {width:235px}
+/* products.html */
+#page4 #content .col-1 {width:292px;margin-right:9px}
+#page4 #content .col-2 {width:292px}
+#page4 #content .col-3 {width:655px;margin-right:41px}
+#page4 #content .col-4 {width:235px}
+#page4 #content {padding:12px 0}
+#page4 #content .list-2 li {padding-left:26px;background:url(../images/pic-1.gif) 0 4px no-repeat}
+#page4 footer .col-1 {width:190px;margin-right:55px}
+#page4 footer .col-2 {width:110px;margin-right:55px}
+#page4 footer .col-3 {width:140px;margin-right:65px}
+#page4 footer .col-4 {width:235px}
+/* contacts.html */
+#page5 #content .col-1 {width:292px;margin-right:9px}
+#page5 #content .col-2 {width:292px}
+#page5 #content .col-3 {width:655px;margin-right:41px}
+#page5 #content .col-4 {width:235px}
+#page5 #content {padding:12px 0}
+#page5 #content .block-news {padding:27px 33px 36px}
+#page5 footer .col-1 {width:190px;margin-right:55px}
+#page5 footer .col-2 {width:110px;margin-right:55px}
+#page5 footer .col-3 {width:140px;margin-right:65px}
+#page5 footer .col-4 {width:235px}
+
+
+
+/*LOG IG warp effect*/
+
+
+
+
+.wrap {
+  margin: 0 auto;
+} 
+
+
+
+
+.login input[type=Label] {
+  animation: bounce 1s;
+  -webkit-appearance: none;
+}
+
+
+.login input[type=text] {
+  animation: bounce 1s;
+  -webkit-appearance: none;
+}
+.login input[type=password] {
+  animation: bounce1 1.3s;
+}
+.login input[type=submit], 
+.login input[type=button] {
+  animation: bounce2 1.6s;
+} 
+
+
+@keyframes bounce {
+  0% { transform: translateY(-250px); opacity: 0; }
+} 
+@keyframes bounce1 {
+  0% {  opacity: 0; }
+  40% { transform: translateY(-100px); opacity: 0;}
+}
+@keyframes bounce2 {
+  0% {  opacity: 0; }
+  70% { transform: translateY(-20px); opacity: 0;}
+}      
+
+
+/*fields style*/
+
+  
+	   
+	input[type="text"], input[type="password"]{
+		box-shadow: 0px 0px 0px 2px #f2f5f7;
+		
+  -webkit-box-shadow:   1px 1px 1px 2px #ccc;
+  box-shadow:           1px 1px 2px 2px #ccc;
+		color:#1E1F1F 
+	}
+	
+	input[type="text"]:focus, input[type="password"]:focus{
+		box-shadow: 0px 0px 0px 4px #e0f1fc;
+		border:1px solid #7dc6dd;
+	}
+	
+	input[type="checkbox"] {
+		vertical-align: middle;
+	}
+	
+	
+	button {
+		background:url(../images/login.png) no-repeat;
+		width:82px;
+		height:32px;
+		border:0px;
+		
+	}
+	
+	button:hover {
+		background:url(../images/login_hover.png) no-repeat;
+		width:82px;
+		height:32px;
+		border:0px;
+	}
+	
+	button:active {
+		background:url(../images/login_active.png) no-repeat;
+		width:82px;
+		height:32px;
+		border:0px;
+	}	
+	
+	
+	label {
+		display: inline;
+		margin-left: 24px;
+		vertical-align: middle;
+	}
+	
+	label span {
+		color: #555555;
+		font-size: 12px;
+	}
+	
+	.table { 
+border: 1px solid #9BA0AF;
+height:152px;
+width: 476px;
+background: #F1F1F4;
+ 
+-moz-box-shadow:    3px 3px 5px 6px #ccc;
+  -webkit-box-shadow: 3px 3px 5px 6px #ccc;
+  box-shadow:         3px 3px 5px 6px #ccc;
+}
+ 
+.table td {
+ padding: 10px;
+ border-bottom: 1px solid #ddd;
+}
+.table thead td {
+ font-weight: bold;
+ border-bottom: 3px double #ddd;
+ border-top: 1px solid #ddd;
+ background: #fff;
+}
+.table .odd td { background: #fff; }
